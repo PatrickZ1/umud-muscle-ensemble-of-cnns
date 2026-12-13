@@ -1,0 +1,17 @@
+/weights/*
+/output/*
+/data/images/*
+!**/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+/dataset/original
+/dataset/samples/
+/dataset/training_data/
+# results of the training, new annotations, and the folders and files in the examples of the documentation
+/training/networks/
+/reference_annotations/*/
+!/reference_annotations/reference_annotation/
+/my_*
+/new_images/
+/new_output/
+/run.log

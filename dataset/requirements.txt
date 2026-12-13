@@ -1,0 +1,9 @@
+# Python 3.11 or newer and a CUDA GPU. For CUDA 12, install cupy-cuda12x instead.
+cupy-cuda13x==14.1.1
+numpy==2.4.2
+pandas==3.0.1
+pillow==12.1.1
+scikit-image==0.26.0
+scipy==1.17.0
+skan==0.13.1
+tqdm==4.67.3

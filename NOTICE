@@ -1,0 +1,16 @@
+UMUD Challenge: Muscle Architecture in Ultrasound Data
+Copyright 2026 Patrick Ziegler
+
+The code is licensed under the Apache License 2.0 (LICENSE), the data listed
+in LICENSE-DATA under CC BY-NC-SA 4.0.
+
+This product contains code adapted from other works, which are also licensed
+under the Apache License 2.0:
+
+- inference/dl_track.py: DL_Track_US, Copyright 2023 Paul Ritsche,
+  https://github.com/PaulRitsche/DL_Track_US
+- inference/public_resnet34.py: Kaggle notebook "trying some stuff with
+  ultrasound geometry" by prvsiyan (https://www.kaggle.com/prvsiyan),
+  https://www.kaggle.com/code/prvsiyan/trying-some-stuff-with-ultrasound-geometry
+
+THIRD_PARTY.md describes the changes and lists the other sources.

@@ -1,0 +1,4 @@
+# Python 3.11 or newer, no GPU needed
+numpy==2.4.2
+opencv-python==5.0.0.93
+pillow==12.1.1
